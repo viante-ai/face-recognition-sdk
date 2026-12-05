@@ -112,10 +112,10 @@ All documented endpoints use the HTTP `POST` method.
 
 | Endpoint | Input | Function |
 |---|---|---|
-| `/api/face_detect` | Multipart form-data | Face detection and facial attribute analysis |
+| `/api/face_detect` | All Image Format - Multipart form-data | Face detection and facial attribute analysis |
 | `/api/face_detect_base64` | JSON | Face detection and facial attribute analysis |
-| `/api/face_match` | Not specified in this README | Face matching |
-| `/api/face_match_base64` | Not specified in this README | Face matching |
+| `/api/face_match` | All Image Format - Multipart form-data | Face matching |
+| `/api/face_match_base64` | JSON | Face matching |
 
 **Base URL**
 
